@@ -14,13 +14,15 @@ We create a representer and provide it with a reference dataset
 ```
 RepresenterType* representer = RepresenterType::Create("reference.vtk");
 ```
-In a second step we create a data manager, which holds the datasets we would like to use for building the model. We provide the representer object to the datamanager, to tell it that it how the data need to be converted and interpreted. Then we add our data to the datamanager using the AddDataset method.
+In a second step we create a data manager, which holds the datasets we would like to use for building the model. We provide the representer object to the datamanager, to tell it that it how the data need to be converted and interpreted. Then we add our data to the datamanager using the AddDataset method
+(It is assumed here that all the datasets are already in correspondence):
 ```
 DataManagerType* datamanager = DataManagerType::Create(representer);
 datamanager->AddDataset("dataset1.vtk");
 datamanager->AddDataset("dataset2.vtk");
 datamanager->AddDataset("dataset3.vtk");
 ```
+
 To build a standard PCA model, we use the PCAModelBuilder. The first parameters is a list of samples, which we obtain from the DataManager. The second parameter is the variance of a Gaussian noise term. It specifies how noisy we think the data is.
 ```
 ModelBuilderType* modelBuilder = ModelBuilderType::Create();
