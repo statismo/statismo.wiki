@@ -36,7 +36,11 @@ model->Save("filename.h5")
 ```
 This stores all the information that is needed to restore the model in a single HDF5 file. 
 
-To later load a model to use it from an application, we simply call
+To later load a model to use it from an application, we simply call:
 ```
 StatisticalModelType* newModel = StatisticalModelType::Load("filename.h5")
 ```
+### More examples
+For more examples using different Representers and ModelBuilders see the [Example Folder](https://github.com/statismo/statismo/tree/master/Examples).
+
+
