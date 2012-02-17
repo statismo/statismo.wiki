@@ -9,7 +9,7 @@ typedef vtkPolyDataRepresenter RepresenterType;
 typedef statismo::DataManager<RepresenterType> DataManagerType;
 typedef statismo::PCAModelBuilder<RepresenterType> ModelBuilderType;
 typedef statismo::StatisticalModel<RepresenterType> StatisticalModelType;    
-````
+```
 
 We create a representer and provide it with a reference dataset
 ```
