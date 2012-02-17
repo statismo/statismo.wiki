@@ -3,12 +3,13 @@ Here we give a simple example how Statismo can be used to build a simple shape m
 The first step when using Statismo is to decide which representer to choose:
 (For more about Representers see [Representer](Representer)).
 In VTK, shapes are most conveniently represented using vtkPolyData. We therefore choose the VTKPolyDataRepresenter. All the classes that we are later going to use are parametrized with that representer.
-```        
+
+```
 typedef vtkPolyDataRepresenter RepresenterType;
 typedef statismo::DataManager<RepresenterType> DataManagerType;
 typedef statismo::PCAModelBuilder<RepresenterType> ModelBuilderType;
 typedef statismo::StatisticalModel<RepresenterType> StatisticalModelType;    
-```
+````
 
 We create a representer and provide it with a reference dataset
 ```
