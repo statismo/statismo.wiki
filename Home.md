@@ -10,4 +10,5 @@ Statismo is designed to be independent of the representation of the given data s
 * [A simple example](wiki/SimpleExample)
 * [Features](wiki/Features)
 * [Main Concepts](wiki/Concepts)
+* [Known Issues](wiki/KnownIssues)
 
