@@ -2,7 +2,7 @@
 * **High level:** Statismo provides a high level interface to Statistical Models. Statismo lets you work with shapes and images instead of with Eigenvectors and Eigenvalues
 * **Fully probabilistic:** Statismo uses Probabilistic Principal Component Analysis as its underlying model, which gives a fully probabilistic interpretation to statistical shape models. 
 * **Library independent:** Statismo can be used with any shape or image library (e.g. vtk, itk, ...), by writing a simple [Representer](Representer) class.
-* **Repreducible:** Statismo stores metadata along with the model data, to make model building reproducible.
+* **Reproducible:** Statismo stores metadata along with the model data, to make model building reproducible.
 * **Efficient and flexible storage:** Statismo saves the data in HDF5 Format. This allows us to store all the data in a **single** file, which makes models easy to exchange. Furthermore, as HDF5 is supported by a large number of programs (including Matlab and R), the raw data is easy to access.
 * **State of the art algorithms:** Statismo includes algorithms for building models that are conditioned on further information (such as e.g. known partial shapes or even surrogate variables). 
 
