@@ -33,7 +33,7 @@ The model is now built and ready to use. For example, we can explore the model b
 ```
 vtkPolyData* aSample = model->DrawSample();
 ```
-Most often, however, we simply want to save the model after it has been built:
+Most often, however, we simply want to save the model after it has been built, to use it later from another application. This is done by calling:
 ```
 model->Save("filename.h5")
 ```
@@ -43,6 +43,8 @@ To later load a model to use it from an application, we simply call:
 ```
 StatisticalModelType* newModel = StatisticalModelType::Load("filename.h5")
 ```
+See the [API Documentation](http://statismo.github.com/statismo/classdoc/html/classstatismo_1_1StatisticalModel.html) for a detailed description of the individual functions the StatisticalModel class offers. 
+
 ### More examples
 For more examples using different Representers and ModelBuilders see the [Example Folder](https://github.com/statismo/statismo/tree/master/Examples).
 
