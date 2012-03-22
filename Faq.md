@@ -1,0 +1,4 @@
+**Question:** How do I compile statismo - There is no CMake file in the statismo directory<br>
+**Answer:** Statismo is a header only library. You simply include the necessary header files into your C++ program and statismo will be compiled together with your program. You need to make sure, however, that you specify all the required include and library dirs. The easiest way is to include the file
+[statismo-config.cmake](https://github.com/statismo/statismo/blob/master/statismo-config.cmake) in your CMakeLists.txt.
+Have a look at the [Examples](https://github.com/statismo/statismo/tree/master/Examples) and in particular at the [CMakeLists.txt](https://github.com/statismo/statismo/blob/master/Examples/VTK/CMakeLists.txt) to see how to compile a typical application. 
