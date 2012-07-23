@@ -7,8 +7,5 @@ A sample is a representation of a dataset as it is obtained by sampling from the
 
 The exact relationship between a dataset and a sample is defined by the [Representer](Representer). A representer may for example choose to align the datasets to a common reference before building the model. Another, very fancy, representer may even do a non-rigid registration of the datasets.
 
-### Instance
-An instance is closely related to the concept of a sample. In the Probabilistic PCA Model, we assume that the data our model explains are subject to uncorrelated Gaussian noise. Consequently, when we obtain a sample from the model, this sample is also subject to this noise. An instance of the model instead does not include this noise. In other words, an instance is a sample from the model with the noise is suppressed.
-
 ### Representer
 Representer is a class that abstracts all dataset specific aspects from the library. It provides a unified interface for creating, reading or writing datasets, etc. (i.e. it is an adapter). Furthermore, it defines the methods to convert a dataset into the sample representation used by the model. See [Representer](Representer) for details.
