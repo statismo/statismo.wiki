@@ -9,8 +9,6 @@ Statismo is designed to be independent of the representation of the given data s
 ### More information
 * [A simple example](wiki/SimpleExample)
 * [Compiling an application that uses statismo](wiki/compilation)
-* [Features](wiki/Features)
-* [Main Concepts](wiki/Concepts)
+* [Statismo Documentation](wiki/Documentation)
 * [Frequently Asked Questions](wiki/FAQ)
 * [Known Issues](wiki/Known Issues)
-
