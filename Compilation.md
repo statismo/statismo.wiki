@@ -30,6 +30,5 @@ include_directories(${STATISMO_INCLUDE_DIRS} ${VTK_INCLUDE_DIR})
 link_directories(${STATISMO_LIBRARY_DIR} ${VTK_LIBRARY_DIR})
  
 add_executable (vtkBuildShapeModelExample BuildShapeModelExample.cxx) 
-ADD_DEPENDENCIES(vtkBuildShapeModelExample HDF5)
 target_link_libraries (vtkBuildShapeModelExample ${STATISMO_LIBRARIES} ${VTK_LIBRARIES})
 ```
