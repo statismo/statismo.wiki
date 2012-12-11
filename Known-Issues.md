@@ -10,3 +10,8 @@ In case you compile against VTK or ITK, make sure that these toolkits are also c
 
 *We currently don't know how to properly fix this issue, as we are neither Windows nor CMake gurus. 
 Any help is greatly appreciated.*
+
+### Compilation on Windows fails due to missing HDF5 folder
+*Problem*: On some versions of Windows it may happen that the HDF5 folder in the build directory is not created during compilation. 
+*Solution*: 
+Create the folder manually and rerun compilation.
