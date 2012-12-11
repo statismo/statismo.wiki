@@ -13,5 +13,6 @@ Any help is greatly appreciated.*
 
 ### Compilation on Windows fails due to missing HDF5 folder
 *Problem*: On some versions of Windows it may happen that the HDF5 folder in the build directory is not created during compilation. 
+
 *Solution*: 
 Create the folder manually and rerun compilation.
