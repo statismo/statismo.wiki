@@ -1,4 +1,4 @@
-# Statistical shape modeling at the University of Basel
+## Statistical shape modeling at the University of Basel ##
 
 We are using statismo for diverse project related to statistical modeling. 
 We have built a range of different models of the human anatomy, such as 
