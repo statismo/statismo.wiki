@@ -7,4 +7,4 @@ Our main applications are model based registration and segmentation as well as t
 
 **More information:** [Gravis webpage](http://gravis.cs.unibas.ch)
 
-**Contact:** {marcel.luethi, thomas.albrecht, christoph.jud, thomas.vetter}@unibas.ch
+**Contact:** {marcel.luethi}@unibas.ch
