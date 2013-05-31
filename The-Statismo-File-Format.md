@@ -1,0 +1,1 @@
+[Statismo File Format documentation](https://docs.google.com/document/d/1ySwSsD-di8ez5WnViLl4VsYeRI-ggVa-HQRxG4kLjH4/edit?usp=sharing)
