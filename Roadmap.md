@@ -1,5 +1,4 @@
-
-## Release 0.9 (Planned release date, 1. July, 2013) 
+## Release 0.81 (Planned release date, 1. July, 2013) 
 
 ### Major changes
 * Standardized file format
@@ -10,7 +9,7 @@
 * Fitting
      * Interpolating statistical deformation model transform
 
-## Release 1.0 (Planned release data, 1st. September 2013)
+## Release 0.9 (Planned release data, 1st. September 2013)
 ### Major changes
 * Split representer in representation and pre-processing part
 * Model builder for general Gaussian processes (allows for non-rigid registration)
