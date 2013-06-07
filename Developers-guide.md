@@ -1,6 +1,7 @@
 This page explains the basic workflow used in the development of statismo.
 
 ## A step by step guide to the git/github workflow
+
 ###Fork the repository
 Create your own fork of the repository and clone it on your system.
 You will find detailed instructions on how to do this in this [article](https://help.github.com/articles/fork-a-repo) .
