@@ -3,7 +3,7 @@ There are several ways on how you can help us to improve statismo.
 ### Feedback and bug reports
 The easiest one is by giving us feedback and tell us what works well for you and what should be improved. 
 If you find bug, please use Github's issue tracker to report it to us. 
-If you like statismo, spread the word by reviewing statismo on the Insight Journa [website](http://www.insight-journal.org/search/?search=statismo) or cite our [publication](http://www.insight-journal.org/download/viewpdf/871/1/download). 
+If you like statismo, spread the word by reviewing statismo on the Insight Journal [website](http://www.insight-journal.org/search/?search=statismo) or cite our [publication](http://www.insight-journal.org/download/viewpdf/871/1/download). 
 
 ### Improve build environment
 One of the weak points of statismo is that it may, depending on your system, be difficult to get it to compile. A part of the problem is that there are so many different system configurations out there. Another part is that we are not CMake experts. We would definitely greatly appreciate any improvement that make statismo more easy to install. 
