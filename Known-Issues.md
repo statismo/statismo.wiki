@@ -16,3 +16,8 @@ Any help is greatly appreciated.*
 
 *Solution*: 
 Create the folder manually and rerun compilation.
+
+### Python Wrapping on Windows
+* Problem*: On some versions of Windows, the Python Wrapping seems to cause link errors. 
+Unfortunately we currently don't have a solution for it, nor the capacity to look at this issue in depth. 
+Hints or contributions are greatly appreciated.
