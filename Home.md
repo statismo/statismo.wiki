@@ -8,9 +8,7 @@ Statismo is designed to be independent of the representation of the given data s
 
 ### More information
 * [Quickstart guide](wiki/Quickstart guide)
-* [Compiling an application that uses statismo](wiki/compilation)
 * [Statismo Documentation](wiki/Documentation)
-* [Frequently Asked Questions](wiki/FAQ)
-* [Projects using statismo](wiki/projects)
+* [Compiling an application that uses statismo](wiki/compilation)
 * [Roadmap](wiki/roadmap)
 * [Known Issues](wiki/Known Issues)
