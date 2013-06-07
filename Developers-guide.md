@@ -48,8 +48,10 @@ create a pull request (see this [article](https://help.github.com/articles/creat
     * Never work directly in the master branch *
 * Always test that your contribution compiles
     * You may have to run a `$make clean` to enforce that all parts are rebuilt
-* Write descriptive commit messages that clearly explain the task that you worked on
-* If possible, run the unit tests.
+* Write descriptive commit messages that clearly explain the task that you worked on. 
+  Start by providing a one line description of your commit (< 80 characters)
+  Then detail the content of your commit in a separate paragraph
+* In case the Python Wrappings work on your system, run the unit tests.
 
 ## How to run the unit tests
 There are two types of unit tests. One test suite tests the Representers. These tests are written in C++ and can be compiled by switching on the feature BUILD_REPRESENTER_TESTS in CMake (you only see the feature in advanced mode). To run the tests, simply type make test in the build directory. 
