@@ -6,3 +6,4 @@
 * [Statismo overview (Presentation slides)](https://github.com/downloads/statismo/statismo/statismo_teaser.pdf)
 * [Statismo introduction, Presentation held at "Statismo - Get Together"  (Presentation slides)]
 (https://docs.google.com/file/d/0BzIn1zFCNzg7cGxaRW9iUkhwWlE/edit?usp=sharing)
+* [Unifying Shape model fitting and non-rigid registration (Presentation slides)] (https://docs.google.com/file/d/0BzIn1zFCNzg7WnVvR1hmWFY1SEU/edit?usp=sharing)
