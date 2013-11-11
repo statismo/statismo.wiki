@@ -1,5 +1,28 @@
-# A simple example
+## Installation
+As a first step you need to download and compile statismo. 
+You can either clone the code using
+
+```
+git clone https://github.com/statismo/statismo.git
+```
+
+or download the latest release (0.81), as a [zip archive](https://github.com/statismo/statismo/archive/v0.81-rc.1.zip).
+
+
+Compilation is done using a standard CMake workflow. On Unix systems, you would write
+```
+mkdir builddir
+cd builddir
+ccmake .
+make install
+```
+to build and install statismo.
+
+For the following example, we also assume that you have a working version of [VTK](http://www.vtk.org) installed. 
+
+## A simple example
 Here we give a simple example how Statismo can be used to build a simple shape model using VTK. 
+
 The first step when using Statismo is to decide which representer to choose:
 (For more about Representers see [Representer](Representer)).
 In VTK, shapes are most conveniently represented using vtkPolyData. We therefore choose the VTKPolyDataRepresenter. All the classes that we are later going to use are parametrized with that representer.
@@ -45,6 +68,31 @@ StatisticalModelType* newModel = StatisticalModelType::Load("filename.h5")
 ```
 See the [API Documentation](http://statismo.github.com/statismo/classdoc/html/classstatismo_1_1StatisticalModel.html) for a detailed description of the individual functions the StatisticalModel class offers. 
 
-### More examples
-For more examples using different Representers and ModelBuilders see the [Example Folder](https://github.com/statismo/statismo/tree/master/Examples).
 
+### Compiling the example program
+We assume that you saved the code above in a file names \(BuildShapeModelExample.cxx\). 
+To compile the example, you need to create a file CMakeLists.txt that contains the following instructions:
+
+```
+CMAKE_MINIMUM_REQUIRED(VERSION 2.6)
+PROJECT(example)
+
+FIND_PACKAGE(STATISMO REQUIRED)
+
+FIND_PACKAGE(VTK REQUIRED)
+include (${VTK_USE_FILE})
+
+FILE(GLOB INCLUDE_FILES *.h)
+FILE(GLOB SOURCE_FILES  *.txx *.cpp)
+
+include_directories(${STATISMO_INCLUDE_DIRS} ${VTK_INCLUDE_DIR})
+link_directories(${STATISMO_LIBRARY_DIR} ${VTK_LIBRARY_DIR})
+ 
+add_executable (BuildShapeModelExample BuildShapeModelExample.cxx) 
+target_link_libraries (BuildShapeModelExample ${STATISMO_LIBRARIES} ${VTK_LIBRARIES})
+```
+
+You can run CMake again to compile the program.
+
+## More examples
+For more examples using different Representers and ModelBuilders see the [Example Folder](https://github.com/statismo/statismo/tree/master/Examples).
