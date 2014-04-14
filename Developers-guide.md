@@ -27,7 +27,7 @@ To do this, checkout the master branch and pull the changes from the upstream re
 ~~~
 $git checkout master
 $git fetch upstream
-$git pull --rebase upstream master
+$git rebase upstream/master
 ~~~
 
 Then go back to your feature branch, `$git checkout my-feature-branch`
