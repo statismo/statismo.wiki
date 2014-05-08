@@ -6,7 +6,7 @@ use in your own project. The file can be found in the folder `lib/cmake/statismo
 A simple `CMakeLists` file to compile the [Shape model example](https://github.com/statismo/statismo/blob/master/Examples/VTK/BuildShapeModelExample.cxx)
 looks like this.
 ```
-CMAKE_MINIMUM_REQUIRED(VERSION 2.6)
+CMAKE_MINIMUM_REQUIRED(VERSION 2.8.10)
 PROJECT(example)
 
 FIND_PACKAGE(STATISMO REQUIRED)
@@ -14,13 +14,12 @@ FIND_PACKAGE(STATISMO REQUIRED)
 FIND_PACKAGE(VTK REQUIRED)
 include (${VTK_USE_FILE})
 
-
 FILE(GLOB INCLUDE_FILES *.h)
 FILE(GLOB SOURCE_FILES  *.txx *.cpp)
 
-include_directories(${STATISMO_INCLUDE_DIRS} ${VTK_INCLUDE_DIR})
-link_directories(${STATISMO_LIBRARY_DIR} ${VTK_LIBRARY_DIR})
- 
+include_directories(${STATISMO_INCLUDE_DIRS} ${STATISMO_HDF5_INCLUDE_DIRS} ${VTK_INCLUDE_DIR})
+link_directories(${STATISMO_HDF5_LIBRARY_DIR} ${VTK_LIBRARY_DIR})
+
 add_executable (vtkBuildShapeModelExample BuildShapeModelExample.cxx) 
-target_link_libraries (vtkBuildShapeModelExample ${STATISMO_LIBRARIES} ${VTK_LIBRARIES})
+target_link_libraries (vtkBuildShapeModelExample ${STATISMO_HDF5_LIBRARIES} ${VTK_LIBRARIES})
 ```
