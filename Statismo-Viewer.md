@@ -1,1 +1,2 @@
-The statismo viewer can be downloaded [here](http://statismo.cs.unibas.ch/statismo-ui.jar)
+The statismo viewer can be downloaded [here](http://statismo.cs.unibas.ch/statismo-ui.jar).
+More information is coming soon ...
