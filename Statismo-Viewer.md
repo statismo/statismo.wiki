@@ -1,2 +1,13 @@
-The statismo viewer can be downloaded [here](http://statismo.cs.unibas.ch/statismo-ui.jar).
-More information is coming soon ...
+Statistical Shape Models created with statismo can easily be visualized using the [Statismo Viewer](http://statismo.cs.unibas.ch/statismo-ui.jar).
+
+![Statismo Viewer Screenshot](http://statismo.cs.unibas.ch/statismo-ui.png)
+
+The viewer is a standalone application written in Scala, and should run on any JRE >= Java 6, on Linux (32/64 bit), Windows (32/64 bit), and MacOS (>= 10.7, 64 bit, Java 6 only).
+
+To start the program, issue "java -jar statismo-ui.jar". (On Windows, you should also be able to double-click the jar file).
+
+To open a statistical shape model, use the File menu, or right-click on the "Statistical Shape Models" in the tree at the left side. (There are various other options available by right-clicking nodes in that tree...). You can also pass files to be opened as command-line parameters.
+
+Feel free to experiment with the various features of the program, but please note that this program is still under development, so you may encounter a few glitches here and there. Feedback and bug reports are welcome! 
+
+[Download](http://statismo.cs.unibas.ch/statismo-ui.jar) (160 MB)
