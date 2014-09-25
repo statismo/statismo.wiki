@@ -95,4 +95,4 @@ target_link_libraries (BuildShapeModelExample ${STATISMO_LIBRARIES} ${VTK_LIBRAR
 You can run CMake again to compile the program.
 
 ## More examples
-For more examples using different Representers and ModelBuilders see the [Example Folder](https://github.com/statismo/statismo/tree/master/Examples).
+For more examples using different Representers and ModelBuilders see the [ITK-Example Folder](https://github.com/statismo/statismo/tree/master/modules/ITK/examples) or [VTK-Example Folder](https://github.com/statismo/statismo/tree/master/modules/VTK/examples).
