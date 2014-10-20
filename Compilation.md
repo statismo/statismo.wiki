@@ -3,7 +3,7 @@ Statismo provides the file `statismo-config.cmake`, which sets up variables that
 include directores for statismo and hdf5. 
 The file can be found in the folder `lib/cmake/statismo-<<VERSION>>` in your installation directory.
 
-A simple `CMakeLists` file to compile the [Shape model example](https://github.com/statismo/statismo/blob/master/Examples/VTK/BuildShapeModelExample.cxx)
+A simple `CMakeLists` file to compile the [Shape model example](https://github.com/statismo/statismo/tree/master/modules/VTK/examples)
 looks like this:
 ```
 CMAKE_MINIMUM_REQUIRED(VERSION 2.8.10)
