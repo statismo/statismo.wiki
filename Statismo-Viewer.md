@@ -10,4 +10,4 @@ To open a statistical shape model, use the File menu, or right-click on the "Sta
 
 Feel free to experiment with the various features of the program, but please note that this program is still under development, so you may encounter a few glitches here and there. Feedback and bug reports are welcome! 
 
-[Download](http://statismo.cs.unibas.ch/statismo-ui.jar) (Version **0.2.3**, 185 MB)
+[Download](http://statismo.cs.unibas.ch/statismo-ui.jar) (Version **0.2.5**, 151 MB)
