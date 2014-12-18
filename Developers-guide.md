@@ -47,7 +47,7 @@ git rebase develop
 
 ### push changes to github and create pull request
 Now you can push your changes to github `git push origin my-feature-branch` and 
-create a pull request (see this [article](https://help.github.com/articles/creating-a-pull-request))
+create a pull request (see this [article](https://help.github.com/articles/creating-a-pull-request)). Remember to specify the correct branch (usually `develop`) for the pull request.
 
 
 
