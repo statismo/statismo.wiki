@@ -14,3 +14,5 @@ Statismo is designed to be independent of the representation of the given data s
 * [Roadmap](wiki/roadmap)
 * [How to contribute](wiki/How to contribute)
 * [Known Issues](wiki/Known Issues)
+
+* [Statismo CLI (upcoming)](wiki/statismo cli)
