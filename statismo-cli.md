@@ -6,7 +6,10 @@ The following list contains proposals for command line tools. Each subpage docum
 *This list is very preliminary and likely to change as we start with the implementation!*
 
 ## Model building
-* [statismo-build-model](cli-statismo-build-model) Builds statismo models from data or kernels
+* [statismo-build-shape-model](CLI Statismo Build Shape Model) Builds a standard PCA shape model 
+* [statismo-build-deformation-model](CLI Statismo Build Deformation Model) Builds a PCA deformation model
+* [statismo-build-gp-model](CLI Statismo Build GP Model) Builds a shape or deformation model defined by a Gaussian process
+
 
 ## Model transformations
 * [statismo-posterior](cli-statismo-posterior) Builds posterior models from existing models
