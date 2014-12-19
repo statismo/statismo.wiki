@@ -22,7 +22,7 @@ statismo-build-gp-model is used to build a shape or deformation model from a gau
   : Specify the kernel parameters. The exact parameter depend on the kernel
 
 -s *SCALE*, \--scale=*SCALE* 
-  : A scaling factor that determines the size of the average deformation.
+  : A scaling factor the kernel is scaled with
 
 # Examples 
 
