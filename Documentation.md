@@ -1,4 +1,4 @@
-* [API Documentation](http://statismo.github.io/docs/api/v0.10.1/html/index.html)
+* [API Documentation](http://statismo.github.io/docs/api/v0.10/html/index.html)
 * [Main Concepts](Concepts)
 * [Developers guide](Developers Guide)
 * [Statismo file format](The-Statismo-File-Format)
