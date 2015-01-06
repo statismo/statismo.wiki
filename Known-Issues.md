@@ -1,6 +1,6 @@
 ## Compiling on Windows
 
-Statismo uses the HDF5 library to store statistical shape models. Unfortunately, there is a [bug](http://public.kitware.com/Bug/view.php?id=14111) in CMake's module to find HDF5 on Windows. 
+Statismo uses the HDF5 library to store statistical shape models. Unfortunately, there is a [**bug**](http://public.kitware.com/Bug/view.php?id=14111) in CMake's module to find HDF5 on Windows. 
 
 The Statismo Superbuild contains a workaround for this bug, explicitly setting the correct HDF5 version in all components (ITK, VTK, HDF5, statismo). 
 
