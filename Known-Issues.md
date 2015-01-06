@@ -4,7 +4,7 @@ Statismo uses the HDF5 library to store statistical shape models. Unfortunately,
 
 The Statismo Superbuild contains a workaround for this bug, explicitly setting the correct HDF5 version in all components (ITK, VTK, HDF5, statismo). 
 
-This workaround is not guaranteed to work if statismo is compiled without the superbuild or any of the variables 
+This workaround is _not_ guaranteed to work if statismo is compiled without the superbuild or any of the variables 
 
 USE_SYSTEM_ITK 
 
