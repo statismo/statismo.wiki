@@ -20,8 +20,6 @@ statismo-sample is used to draw samples from a model. It's possible to draw diff
 -p, \--parameters *PARAMETERS*
 :	*PARAMETERS* is a list of parameters and their position that will be used to draw a sample. Parameters are speciefied in the following format: **POSITION1**:**VALUE1** **POSITIONn**:**VALUEn**. Unspecified parameters will be set to 0.
 
-format: 1:2 (position:value)
-
 -t \--type *TYPE*
 :	Specifies the type of the model. *TYPE* can either be **shape** or **deformation**.
 
