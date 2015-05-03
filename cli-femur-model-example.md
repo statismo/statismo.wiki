@@ -1,5 +1,5 @@
 # Download data
-Download the statismo [Example data](https://drive.google.com/file/d/0BzIn1zFCNzg7WkVtcXVDd0RKeUk/view?usp=sharing) and unzip the archive. 
+Download the [example data](https://drive.google.com/file/d/0BzIn1zFCNzg7WkVtcXVDd0RKeUk/view?usp=sharing) and unzip the archive. 
 
 # Build a Gaussian process model
 The first step for model building is to establish correspondence between all the shapes. In Statismo this is achieved by fitting a Gaussian process model to each of the shapes. 
