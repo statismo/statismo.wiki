@@ -23,4 +23,5 @@ The following list contains proposals for command line tools. Each subpage docum
 * [statismo-project](cli-statismo-project) Get the pca coefficient and best reconstruction for a dataset 
 * [statismo-fitting](cli-statismo-fitting) Fit a model to a surface or image
 
-
+## Example usecase
+* [Building a femur model](cli-femur-model-example) Shows how we can build a PCA model of the femur
