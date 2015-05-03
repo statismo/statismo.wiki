@@ -1,7 +1,7 @@
-# Get the data
-Download the statismo [Example data](http://shapemodelling.cs.unibas.ch/statismo/exampledata.zip) and unzip the archive. 
+# Download data
+Download the statismo [Example data](https://drive.google.com/file/d/0BzIn1zFCNzg7WkVtcXVDd0RKeUk/view?usp=sharing) and unzip the archive. 
 
-# Building a Gaussian process model
+# Build a Gaussian process model
 The first step for model building is to establish correspondence between all the shapes. In Statismo this is achieved by fitting a Gaussian process model to each of the shapes. 
 To build a Gaussian process model, use the following command 
 ```
@@ -10,7 +10,7 @@ statismo-build-gp-model -r surfaces/VSD001_femur_r.vtk -k gauss -s 50 -p 50 -n 2
 This tells statismo to build a Gaussian processmodel using a gaussian kernel with standard deviation 50 (-p 50) as a covariance function, which is scaled by a factor of 50 (-s). 
 The gaussian process is represented using the 200 basis functions of the Karhunen-Loeve representation (-n 200). As a refrence shape, on which the model is defined, we use the shape VSD001_femur_r.vtk. 
 
-# Sampling example shapes from the model
+# Sample example shapes from the model
 In a next step we sample shapes from the model, in order to assess whether the model is a suitable prior for the registration.  
 This is done using the ```statismo-sample``` command. 
 First we see how the mean shape looks like (-m option in the command). The shapes can be visualized using for example [Paraview](http://www.paraview.org). 
@@ -28,7 +28,7 @@ We can also sample along a principal axis. For example, we visualize the shape c
  ```
  which indicates that we are interested in the sample that differs in its first component 3 standarddeviation from the mean.
 
-# Doing the registration
+# Do the registration
 If we deem that the model is good enough, we are ready to do a model fitting in order to establish point-to-point correspondence. 
 For this, we use the command
 ```
@@ -56,7 +56,7 @@ This allows us to explore the posterior model by e.g. sampling from it using ```
 Note that since this posterior model can only explain instances that pass through the landmark points, the fitting result will also match these landmark points. 
 
 
-# Model building
+# Build the PCA Model
 The surfaces that result from the registrations are now all in correspondence (i.e. have the same number of points as the reference, and denote the "same" anatomical point on the surface).
 We are now in the position to build a PCA model. 
 ```
