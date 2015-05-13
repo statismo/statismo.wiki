@@ -1,9 +1,6 @@
-Within the next few month we intend to provide command line tools for statismo. 
-These tools should make it possible to run the basic tasks needed in shape modeling directly from the command line. Together with installation packages for linux / mac, this should make statismo much easier to install and use. No programming experience will be required anymore for model building.
+This page describes a number of tools, which make it possible to perform shape modelling directly from the command line. 
 
-The following list contains proposals for command line tools. Each subpage documents the usage of the tools. The tools will, in a first step, only support shape models and deformation models. Intensity modeling might be added at a later stage.
-
-*This list is very preliminary and likely to change as we start with the implementation!*
+*The tools are currently only available in the development branch and are still in a testing phase. The interface might change in future releases.*
 
 ## Model building
 * [statismo-build-shape-model](CLI Statismo Build Shape Model) Builds a standard PCA shape model 
