@@ -10,15 +10,15 @@ This page describes a number of tools, which make it possible to perform shape m
 
 ## Model transformations
 * [statismo-posterior](cli-statismo-posterior) Builds posterior models from existing models
-* [statismo-conditional](cli-statismo-condition) Builds conditional models from existing models
-* [statismo-reduce](cli-statismo-reduce) Reduces the variance of a given statismo model
+* [statismo-reduce-model](cli-statismo-reduce) Reduces the variance of a given statismo model
 
 ## Model exploration
 * [statismo-sample](cli-statismo-sample) Draws samples from models
+* [statismo-warp-image](cli-statismo-warp-image)  Applies a deformation field to an image
 
 ## Model fitting
-* [statismo-project](cli-statismo-project) Get the pca coefficient and best reconstruction for a dataset 
-* [statismo-fitting](cli-statismo-fitting) Fit a model to a surface or image
+* [statismo-fit-surface](cli-statismo-fit-surface) Fits a model iteratively in to a target mesh
+* [statismo-fit-image](cli-statismo-fit-image) Fits a model iteratively to an image
 
 ## Example usecase
 * [Building a femur model](cli-femur-model-example) Shows how we can build a PCA model of the femur
