@@ -25,3 +25,14 @@ This command writes a deformation field (names df-sample). We can either visuali
 ```
 statismo-warp-image -d 2 -i hand_images/hand-0.vtk -f df-sample.vtk -o warped-image.vtk
  ```
+
+# Registration
+Once we have a suitable model, we can use it for registration (i.e. fitting the model to an image). 
+This is achieved using the ```statismo-fit-image``` command. Besides the deformation model (-i), we have to specify the fixed image (-f) and moving image (-m) and a regularization weight (-w). The resulting deformation field (-e) maps each point of the fixed image to the corresponding point in the moving image. 
+The registrered image is a backward warp of the moving image using the deformation field, which implies that if the registration was successful it should look similar as the fixed image. 
+
+```
+statismo-fit-image -d 2 -p -i deformation-model.h5 -f hand_images/hand-0.vtk -m hand_images/hand-1.vtk -w 0.1 -o registered-image.vtk -e deformation-field.vtk
+```
+The ```statismo-fit-image``` command takes as optional parameters landmarks for the fixed and the moving image. See the [documentation](https://github.com/statismo/statismo/wiki/cli-statismo-fit-image) for additional details. 
+
