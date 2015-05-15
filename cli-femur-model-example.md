@@ -65,6 +65,7 @@ We are now in the position to build a PCA model.
 ```
 statismo-build-shape-model  -p GPA -l datalist.txt -o pcamodel.h5
 ```
+The file ```datalist.txt``` is a text file that contains the filenames of all the examples used for model building (one filename per line). 
 Using the option (-p GPA) indicates that we use generalized procrustes analysis to align the data. 
 
 Using the same commands as for the Gaussian process models, we can now visualize or fit the PCA model to a new dataset. 
