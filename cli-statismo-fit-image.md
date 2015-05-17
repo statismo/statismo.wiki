@@ -43,7 +43,7 @@ statismo-fit-image iteratively fits a target image with the help of a model and 
 \--fixed-landmarks *FIXED_LANDMARKS_FILE*
 :	*FIXED_LANDMARKS_FILE* is the path to the the file containing the fixed landmarks.
 
-\--moving--landmarks *MOVING_LANDMARKS_FILE*
+\--moving-landmarks *MOVING_LANDMARKS_FILE*
 :	*MOVING_LANDMARKS_FILE* is the path to the the file containing the moving landmarks. (That's the landmarks on the target image)
 
 -v, \--landmarks-variance *VARIANCE*
