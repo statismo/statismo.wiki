@@ -20,6 +20,6 @@ This page describes a number of tools, which make it possible to perform shape m
 * [statismo-fit-surface](cli-statismo-fit-surface) Fits a model iteratively in to a target mesh
 * [statismo-fit-image](cli-statismo-fit-image) Fits a model iteratively to an image
 
-## Example usecase
+## Example use cases
 * [Building a femur model](cli-femur-model-example) Shows how to build a PCA model from example surfaces.
 * [Deformation models](cli-deformation-model-example) Shows how to work with deformation models
