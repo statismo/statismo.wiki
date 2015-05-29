@@ -1,6 +1,6 @@
 This page describes a number of tools, which make it possible to perform shape modelling directly from the command line. 
 
-*The tools are currently only available in the development branch and are still in a testing phase. The interface might change in future releases.*
+*The Command Line interface is still experimental and might change in future releases.*
 
 ## Model building
 * [statismo-build-shape-model](CLI Statismo Build Shape Model) Builds a standard PCA shape model 
