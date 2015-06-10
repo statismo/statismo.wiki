@@ -7,6 +7,7 @@ Statismo can be used to build and represent all of these models.
 Statismo is designed to be independent of the representation of the given data set and can thus be used with many different standard libraries such as [VTK](http://www.vtk.org) and [ITK](http://www.itk.org). The link to these libraries is given by a special Representer class, which abstracts all library specific representations and also provides methods to convert the datasets to the vector representation used by Statismo.
 
 ### More information
+* [Building statismo](wiki/buildinstructions)
 * [Statismo Command Line Interface](wiki/statismo cli)
 * [Quickstart guide](wiki/Quickstart guide)
 * [Statismo Documentation](wiki/Documentation)
