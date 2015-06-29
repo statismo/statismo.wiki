@@ -12,7 +12,7 @@ Feel free to experiment with the various features of the program, but please not
 
 [**Download current version**](http://statismo.cs.unibas.ch/viewer/0.4.0/statismo-ui.jar) (Version **0.4.0**, 156 MB)
 
-**Old versions:**
+**Old releases:**
 * [Version 0.2.6](http://statismo.cs.unibas.ch/viewer/0.2.6/statismo-ui.jar) (151 MB)
 
 
