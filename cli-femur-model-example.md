@@ -23,7 +23,7 @@ statismo-sample -i gaussmodel.h5 -m -o mean.vtk
 The mean should in this case coincide with the reference.
 To assess the variation, it is useful to sample a few random instances. This is done by repeatedly calling 
 ```
-statismo-sample -i gaussmodel.h5 -m -o randomsample.vtkIn this sect
+statismo-sample -i gaussmodel.h5 -o randomsample.vtk
 ```
 We can also sample along a principal axis. For example, we visualize the shape change along the first principle axis using the following command
 ```
