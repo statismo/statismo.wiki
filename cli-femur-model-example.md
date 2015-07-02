@@ -27,7 +27,7 @@ statismo-sample -i gaussmodel.h5 -o randomsample.vtk
 ```
 We can also sample along a principal axis. For example, we visualize the shape change along the first principle axis using the following command
 ```
- statismo-sample -i gaussmodel.h5  -p 0:+3  -o pc1p3.vtk
+ statismo-sample -i gaussmodel.h5  -p 1:+3  -o pc1p3.vtk
  ```
  which indicates that we are interested in the sample that differs in its first component 3 standarddeviation from the mean.
 
@@ -53,7 +53,7 @@ statismo-posterior -i gaussmodel.h5 -f VSD001-lm.csv -m VSD002-lm.csv -v 2.0 -o 
 ```
 This allows us to explore the posterior model by e.g. sampling from it In this sectusing ```statismo-sample```. This model can also be used as an input for the fitting procedure
 ```
- statismo-fit-surface -i posteriormodel.h5 -t surfaces/VSD002_femur_r.vtk -w 0.1 -p -o fit.vtk -j fit-projected.vtk
+ statismo-fit-surface -i gpposterior.h5 -t surfaces/VSD002_femur_r.vtk -w 0.1 -p -o fit.vtk -j fit-projected.vtk
 
 ```
 Note that since this posterior model can only explain instances that pass through the landmark points, the fitting result will also match these landmark points. 
