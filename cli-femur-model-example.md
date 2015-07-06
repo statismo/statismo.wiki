@@ -75,4 +75,4 @@ As we have only used very few datasets to build our model, the model will not be
 ```
 statismo-build-gp-model -m pcamodel.h5 -k gaussian -s 5 -p 200 -n 50 -o augmentedpcamodel.h5
 ```
-In this case we specified that we would like to add smooth deformations, modelled by a Gaussian kernel with standard deviation 200 and average scale of 5mm, to our model. This corresponds to the assumption that the bias of the PCA model (i.e. the shape variations that could not be explained by the training data) can be modelled by small and very smoothly varying deformations.
+In this case we specified that we would like to add smooth deformations, modelled by a Gaussian kernel with standard deviation 200 and average scale of 5mm, to our model. This corresponds to the assumption that the bias of the PCA model (i.e. the shape variations that could not be explained by the training data) can be modelled by small and very smoothly varying deformations. We choose to represent the final model using 50 basis functions (-n 50). This parameter should be chosen such that it is larger than the number of principal components of the original model. 
