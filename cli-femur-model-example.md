@@ -73,6 +73,6 @@ Using the same commands as for the Gaussian process models, we can now visualize
 # Enlarge the flexibility of the model 
 As we have only used very few datasets to build our model, the model will not be sufficiently expressive to explain all possible shape variations that occur in practice. Statismo provides the possibility to enlarge the variation, by combining the learned shape variations with deformations that are modelled by the user, by means of a Gaussian process. We can build this new model using again the command ```statismo-build-gp-model```.
 ```
-statismo-build-gp-model -m pcamodel.h5 -k gaussian -s 5 -p 200 -o augmentedpcamodel.h5
+statismo-build-gp-model -m pcamodel.h5 -k gaussian -s 5 -p 200 -n 50 -o augmentedpcamodel.h5
 ```
 In this case we specified that we would like to add smooth deformations, modelled by a Gaussian kernel with standard deviation 200 and average scale of 5mm, to our model. This corresponds to the assumption that the bias of the PCA model (i.e. the shape variations that could not be explained by the training data) can be modelled by small and very smoothly varying deformations.
