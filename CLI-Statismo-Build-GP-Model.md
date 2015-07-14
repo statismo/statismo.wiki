@@ -4,7 +4,7 @@ statismo-build-gp-model - builds shape or deformation models from a given gaussi
 
 # SYNOPSIS
 
-statismo-buid-gp-model [*options*] -r *reference-file* *output-file*
+statismo-build-gp-model [*options*] -r *reference-file* *output-file*
 
 # DESCRIPTION
 
