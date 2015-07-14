@@ -4,7 +4,7 @@ statismo-build-shape-model - builds shape models from a list of meshes
 
 # SYNOPSIS
 
-statismo-buid-shape-model [*options*] *output-file*
+statismo-build-shape-model [*options*] *output-file*
 
 # DESCRIPTION
 
