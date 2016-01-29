@@ -11,7 +11,7 @@ To build a Gaussian process model, use the following command
 statismo-build-gp-model -r surfaces/VSD001_femur_r.vtk -k gaussian -s 50 -p 50 -n 200 gaussmodel.h5
 ```
 This tells statismo to build a Gaussian processmodel using a gaussian kernel with standard deviation 50 (-p 50) as a covariance function, which is scaled by a factor of 50 (-s). 
-The gaussian process is represented using the 200 basis functions of the Karhunen-Loeve representation (-n 200). As a refrence shape, on which the model is defined, we use the shape VSD001_femur_r.vtk. 
+The gaussian process is represented using the 200 basis functions of the Karhunen-Loeve representation (-n 200). As a reference shape, on which the model is defined, we use the shape VSD001_femur_r.vtk. 
 
 # Sample example shapes from the model
 In a next step we sample shapes from the model, in order to assess whether the model is a suitable prior for the registration.  
@@ -38,9 +38,8 @@ For this, we use the command
  statismo-fit-surface -i gaussmodel.h5 -t surfaces/VSD002_femur_r.vtk -w 0.1 -p -o fit.vtk -j fit-projected.vtk
 
 ``` 
-We will get two outputs: A fitting result and a projection of the fit tIn this secto the target surface. The projection will always perfectly coincide with the target. 
-However, if the fit does not explain the target well enough, we will have bad correspondences. Hence we should look at the fitting result and not the projection to assess
-the fitting quality. 
+We will get two outputs: A fitting result and a projection of this mesh to the target surface. The projection will always perfectly coincide with the target. 
+However, if the fit does not explain the target well enough, we will have bad correspondences. Hence we should look at the fitting result and not the projection to assess the fitting quality. 
 For the fitting result we see that there are still some differences. We have now two options: Either we improve the model and see if this leads to better result (we could, for example allow for less smooth deformations by changing the parameter of the gaussian kernel), or we assist the algorithm by adding some known correspondences as landmarks. 
 Here we choose the second option. 
 ```
@@ -51,7 +50,7 @@ This procedure build internally a posterior model, i.e. a shape model which is c
 ```
 statismo-posterior -i gaussmodel.h5 -f VSD001-lm.csv -m VSD002-lm.csv -v 2.0 -o gpposterior.h5
 ```
-This allows us to explore the posterior model by e.g. sampling from it In this sectusing ```statismo-sample```. This model can also be used as an input for the fitting procedure
+This allows us to explore the posterior model by e.g. sampling from it using ```statismo-sample```. This model can also be used as an input for the fitting procedure
 ```
  statismo-fit-surface -i gpposterior.h5 -t surfaces/VSD002_femur_r.vtk -w 0.1 -p -o fit.vtk -j fit-projected.vtk
 
