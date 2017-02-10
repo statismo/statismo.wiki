@@ -6,13 +6,14 @@ The viewer is a standalone application written in Scala, and should run on any J
 
 To start the program, issue "java -jar scalismo-ui.jar". (On Windows, you should also be able to double-click the jar file).
 
-To open a statistical shape model, use the File menu, or right-click on the "Statistical Shape Models" in the tree at the left side. (There are various other options available by right-clicking nodes in that tree...). You can also pass files to be opened as command-line parameters.
+To open a statistical shape model right-click on the "default" group in the tree at the left side. (There are various other options available by right-clicking nodes in that tree...). 
 
 Feel free to experiment with the various features of the program, but please note that this program is still under development, so you may encounter a few glitches here and there. Feedback and bug reports are welcome! 
 
-[**Download current version**](http://statismo.cs.unibas.ch/viewer/0.5.0/scalismo-ui.jar) (Version **0.5.0**, 157 MB)
+[**Download current version**](http://statismo.cs.unibas.ch/viewer/0.10.0/scalismo-ui.jar) (Version **0.10.0**, 149 MB)
 
 **Old releases:**
+* [Version 0.5.0*](http://statismo.cs.unibas.ch/viewer/0.5.0/scalismo-ui.jar) (157 MB)
 * [Version 0.4.0](http://statismo.cs.unibas.ch/viewer/0.4.0/statismo-ui.jar) (156 MB)
 * [Version 0.2.6](http://statismo.cs.unibas.ch/viewer/0.2.6/statismo-ui.jar) (151 MB)
 
