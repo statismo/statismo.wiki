@@ -8,12 +8,12 @@ Statismo is designed to be independent of the representation of the given data s
 
 ### More information
 * [Building statismo](wiki/buildinstructions)
-* [Statismo Command Line Interface](wiki/statismo cli)
-* [Quickstart guide](wiki/Quickstart guide)
+* [Statismo Command Line Interface](wiki/statismo-cli)
+* [Quickstart guide](wiki/Quickstart-Guide)
 * [Statismo Documentation](wiki/Documentation)
 * [Compiling an application that uses statismo](wiki/compilation)
-* [Statismo Viewer](wiki/Statismo Viewer)
+* [Statismo Viewer](wiki/Statismo-Viewer)
 * [Roadmap](wiki/roadmap)
-* [How to contribute](wiki/How to contribute)
-* [Known Issues](wiki/Known Issues)
+* [How to contribute](wiki/How-to-contribute)
+* [Known Issues](wiki/Known-Issues)
 
