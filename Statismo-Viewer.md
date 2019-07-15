@@ -10,19 +10,4 @@ To open a statistical shape model right-click on the "default" group in the tree
 
 Feel free to experiment with the various features of the program, but please note that this program is still under development, so you may encounter a few glitches here and there. Feedback and bug reports are welcome! 
 
-[**Download current version**](http://statismo.cs.unibas.ch/viewer/0.10.0/scalismo-ui.jar) (Version **0.10.0**, 149 MB)
-
-**Old releases:**
-* [Version 0.5.0*](http://statismo.cs.unibas.ch/viewer/0.5.0/scalismo-ui.jar) (157 MB)
-* [Version 0.4.0](http://statismo.cs.unibas.ch/viewer/0.4.0/statismo-ui.jar) (156 MB)
-* [Version 0.2.6](http://statismo.cs.unibas.ch/viewer/0.2.6/statismo-ui.jar) (151 MB)
-
-
-***
-
-**Change log:**
-* 0.5.0: Tons of new visualization features :-)
-* 0.4.0: Bugfixes
-* 0.2.6: updated to JOGL 2.2.4, to support new nVidia drivers
-* 0.2.5: recompiled VTK, to support old (but still vendor-supported) distributions like Scientific Linux 5; dropped support for 32-bit Linux.
-* 0.2.4: first released version
+[**Download current version**](https://github.com/unibas-gravis/scalismo-ui/releases/download/v0.13.0/scalismo-ui.jar) (Version **0.13.0**, 138 MB)
